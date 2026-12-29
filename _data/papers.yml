@@ -1,20 +1,29 @@
-- title: 'Towards stratified sampling for redistricting plans'
-  authors: 'Zijian Wang, Gregory J. Herschlag, Joon-Hyeok Yim, Jonathan C. Mattingly, and Anna C. Gilbert'
-  venue: 'Submitted, 2026'
-  url: 'https://arxiv.org/abs/2609.18741'
-  featured: true
-  links:
-    - {label: 'arXiv', url: 'https://arxiv.org/abs/2609.18741'}
-    - {label: 'PDF', url: 'https://arxiv.org/pdf/2609.18741'}
-
 - title: 'A square-root tree-likeness bound from average hyperbolicity'
   authors: 'Joon-Hyeok Yim'
-  venue: 'Preprint, 2026'
+  venue: 'Preprint, revised December 2026'
   url: '/assets/papers/square-root-tree-arxiv-v4.pdf'
   featured: true
   links:
     - {label: 'arXiv', url: 'https://arxiv.org/abs/2609.18023'}
     - {label: 'PDF', url: '/assets/papers/square-root-tree-arxiv-v4.pdf'}
+
+- title: 'Co-PEER: Auditing Mathematics with Proofs of Error'
+  authors: 'Anna Gilbert, Stephen Xia, Kirill Acharya, Shayan Hundrieser, Benjamin Li, Jan Ondras, Vaishali Surianarayanan, Jason Wang, Joon-Hyeok Yim, Arman Cohan, and Quanquan C. Liu'
+  venue: 'Preprint, 2026'
+  url: 'https://raw.githubusercontent.com/qqliu/CoPEER/main/paper/co-peer.pdf'
+  featured: true
+  links:
+    - {label: 'PDF', url: 'https://raw.githubusercontent.com/qqliu/CoPEER/main/paper/co-peer.pdf'}
+    - {label: 'Code & data', url: 'https://github.com/qqliu/CoPEER'}
+
+- title: 'Towards stratified sampling for redistricting plans'
+  authors: 'Zijian Wang, Gregory J. Herschlag, Joon-Hyeok Yim, Jonathan C. Mattingly, and Anna C. Gilbert'
+  venue: 'Submitted to SIAM Journal on Mathematics of Data Science (SIMODS), 2026'
+  url: 'https://arxiv.org/abs/2609.18741'
+  featured: true
+  links:
+    - {label: 'arXiv', url: 'https://arxiv.org/abs/2609.18741'}
+    - {label: 'PDF', url: 'https://arxiv.org/pdf/2609.18741'}
 
 - title: 'Hyperbolicity, slimness, and minsize, on average'
   authors: 'Anna C. Gilbert and Joon-Hyeok Yim'
@@ -27,7 +36,7 @@
 
 - title: 'Fitting trees to ℓ₁-hyperbolic distances'
   authors: 'Joon-Hyeok Yim and Anna C. Gilbert'
-  venue: 'Advances in Neural Information Processing Systems 36 (NeurIPS 2023), 7263-7288'
+  venue: 'Advances in Neural Information Processing Systems 36 (NeurIPS 2023), 7263–7288'
   url: 'https://arxiv.org/abs/2409.01010'
   featured: true
   links:

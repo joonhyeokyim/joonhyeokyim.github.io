@@ -6,24 +6,42 @@ layout: default
   <div>
     <h1 class="h3 fw-bold border-bottom pb-3 mb-4">CV</h1>
     {{ content }}
-    <p class="mb-5"><a href="{{ '/assets/JoonHyeokYim-CV.pdf' | relative_url }}">View CV (PDF)</a></p>
+    {% assign contact = site.data.settings.contacts | first %}
+    <p class="mb-1"><strong>{{ contact.name | escape }}</strong> · {{ contact.institution | escape }}</p>
+    <p class="mb-1">{{ contact.institution_address | escape }}</p>
+    <p class="mb-5">
+      <a href="mailto:{{ contact.email | escape }}">{{ contact.email | escape }}</a>
+      <span aria-hidden="true"> · </span>
+      <a href="{{ '/assets/JoonHyeokYim-CV.pdf' | relative_url }}">View CV (PDF)</a>
+    </p>
     {% for group in site.data.cv.sections %}
-      <section class="row g-5 mb-5" aria-labelledby="cv-{{ group.key }}">
+      <section class="row gx-5 gy-3 mb-5" aria-labelledby="cv-{{ group.key }}">
         <div class="col-md-3">
           <h2 id="cv-{{ group.key }}" class="h4">{{ group.title | escape }}</h2>
         </div>
         <div class="col-md-9">
-          {% for entry in site.data.cv[group.key] %}
-            <div class="mb-4">
-              <h3 class="h6 fw-bold">{{ entry.title | escape }}</h3>
-              {% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}
-              {% if entry.items %}
-                <ul>
-                  {% for item in entry.items %}<li>{{ item | escape }}</li>{% endfor %}
-                </ul>
-              {% endif %}
-            </div>
-          {% endfor %}
+          {% if group.key == "papers" %}
+            {% include paper-list.html papers=site.data.papers title_tag="h3" %}
+          {% elsif group.key == "projects" %}
+            <ul class="ps-3 mb-0">
+              {% for entry in site.data.cv.projects %}<li class="mb-2">{{ entry.title | escape }}</li>{% endfor %}
+            </ul>
+          {% else %}
+            {% for entry in site.data.cv[group.key] %}
+              <div class="mb-3">
+                <div class="d-flex flex-column flex-sm-row justify-content-between gap-sm-3">
+                  <h3 class="h6 fw-bold mb-1">{{ entry.title | escape }}</h3>
+                  {% if entry.dates %}<span class="text-muted text-nowrap">{{ entry.dates | escape }}</span>{% endif %}
+                </div>
+                {% if entry.description %}<p class="mb-1">{{ entry.description | escape }}</p>{% endif %}
+                {% if entry.items %}
+                  <ul class="ps-3">
+                    {% for item in entry.items %}<li>{{ item | escape }}</li>{% endfor %}
+                  </ul>
+                {% endif %}
+              </div>
+            {% endfor %}
+          {% endif %}
         </div>
       </section>
     {% endfor %}

@@ -1,5 +1,11 @@
-- {title: 'Experience', key: 'experience'}
+- {title: 'Academic Positions', key: 'experience'}
 - {title: 'Education', key: 'education'}
-- {title: 'Current projects', key: 'projects'}
-- {title: 'Teaching', key: 'teaching-experience'}
-- {title: 'Honors', key: 'honors'}
+- {title: 'Papers & Preprints', key: 'papers'}
+- {title: 'Active Projects', key: 'projects'}
+- {title: 'Honors & Awards', key: 'honors'}
+- {title: 'Teaching Experience', key: 'teaching-experience'}
+- {title: 'Work Experience', key: 'additional-experience'}
+- {title: 'Selected Talks & Posters', key: 'talks'}
+- {title: 'Conferences & Workshops', key: 'conferences'}
+- {title: 'Academic Service', key: 'service'}
+- {title: 'Skills', key: 'skills'}

@@ -9,18 +9,6 @@
       {% assign papers = site.data.papers %}
       {% assign title_tag = "h2" %}
     {% endif %}
-    {% for paper in papers %}
-      <article class="mb-4">
-        <{{ title_tag }} class="h5"><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></{{ title_tag }}>
-        <p class="mb-1">{{ paper.authors | escape }}</p>
-        <p class="text-muted mb-1">{{ paper.venue | escape }}</p>
-        <p>
-          {% for link in paper.links %}
-            {% assign prefix = link.url | slice: 0, 1 %}
-            <a href="{% if prefix == '/' %}{{ link.url | relative_url }}{% else %}{{ link.url | escape }}{% endif %}" aria-label="{{ link.label | escape }}: {{ paper.title | escape }}">{{ link.label | escape }}</a>{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}
-          {% endfor %}
-        </p>
-      </article>
-    {% endfor %}
+    {% include paper-list.html papers=papers title_tag=title_tag %}
   </div>
 </section>

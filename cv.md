@@ -1,5 +1,5 @@
 ---
 layout: cv
 title: "CV"
-description: "Experience, education, current projects, teaching, and honors of Joon-Hyeok Yim."
+description: "Curriculum vitae of Joon-Hyeok Yim, postdoctoral researcher at SOTA-MATH, Seoul National University."
 ---

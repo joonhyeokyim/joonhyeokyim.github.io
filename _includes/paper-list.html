@@ -1,0 +1,13 @@
+{% for paper in include.papers %}
+  <article class="mb-4">
+    <{{ include.title_tag }} class="h5"><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></{{ include.title_tag }}>
+    <p class="mb-1">{{ paper.authors | escape }}</p>
+    <p class="text-muted mb-1">{{ paper.venue | escape }}</p>
+    <p>
+      {% for link in paper.links %}
+        {% assign prefix = link.url | slice: 0, 1 %}
+        <a href="{% if prefix == '/' %}{{ link.url | relative_url }}{% else %}{{ link.url | escape }}{% endif %}" aria-label="{{ link.label | escape }}: {{ paper.title | escape }}">{{ link.label | escape }}</a>{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}
+      {% endfor %}
+    </p>
+  </article>
+{% endfor %}

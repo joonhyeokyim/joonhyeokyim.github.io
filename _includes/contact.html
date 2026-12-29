@@ -2,20 +2,14 @@
   <div>
     <h1 class="h3 fw-bold border-bottom pb-3 mb-5">Contact</h1>
     {% for contact in site.data.settings.contacts %}
-    <div class="row g-5 mb-5">
-      <div class="col-md-6">
-        <h2 class="h4">{{ contact.name | escape }}</h2>
-        {% if contact.title or contact.department %}
-        <p>{% if contact.title %}{{ contact.title | escape }}{% endif %}{% if contact.title and contact.department %} | {% endif %}{% if contact.department %}{{ contact.department | escape }}{% endif %}</p>
-        {% endif %}
-        {% if contact.institution or contact.institution_address %}
-        <p>{% if contact.institution %}{{ contact.institution | escape }}{% endif %}{% if contact.institution and contact.institution_address %} | {% endif %}{% if contact.institution_address %}{{ contact.institution_address | escape }}{% endif %}</p>
-        {% endif %}
-        {% if contact.email %}
-        <p>Email: <a href="mailto:{{ contact.email | escape }}">{{ contact.email | escape }}</a></p>
-        {% endif %}
-      </div>
-    </div>
+      <h2 class="h5 fw-bold mb-1">{{ contact.name | escape }}</h2>
+      <p class="mb-3">{{ contact.title | escape }}</p>
+      <address>
+        {{ contact.department | escape }}<br>
+        {{ contact.institution | escape }}<br>
+        {{ contact.institution_address | escape }}
+      </address>
+      <p><a href="mailto:{{ contact.email | escape }}">{{ contact.email | escape }}</a></p>
     {% endfor %}
   </div>
 </div>
