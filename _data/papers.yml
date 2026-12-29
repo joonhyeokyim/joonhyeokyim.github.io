@@ -7,14 +7,14 @@
     - {label: 'arXiv', url: 'https://arxiv.org/abs/2609.18741'}
     - {label: 'PDF', url: 'https://arxiv.org/pdf/2609.18741'}
 
-- title: 'A quantitative tree-likeness bound from average hyperbolicity'
+- title: 'A square-root tree-likeness bound from average hyperbolicity'
   authors: 'Joon-Hyeok Yim'
   venue: 'Preprint, 2026'
-  url: 'https://arxiv.org/abs/2609.18023'
+  url: '/assets/papers/square-root-tree-arxiv-v4.pdf'
   featured: true
   links:
     - {label: 'arXiv', url: 'https://arxiv.org/abs/2609.18023'}
-    - {label: 'PDF', url: 'https://arxiv.org/pdf/2609.18023'}
+    - {label: 'PDF', url: '/assets/papers/square-root-tree-arxiv-v4.pdf'}
 
 - title: 'Hyperbolicity, slimness, and minsize, on average'
   authors: 'Anna C. Gilbert and Joon-Hyeok Yim'
