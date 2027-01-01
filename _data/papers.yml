@@ -1,11 +1,11 @@
 - title: 'A square-root tree-likeness bound from average hyperbolicity'
   authors: 'Joon-Hyeok Yim'
   venue: 'Preprint, revised December 2026'
-  url: '/assets/papers/square-root-tree-arxiv-v4.pdf'
+  url: 'https://arxiv.org/abs/2609.18023'
   featured: true
   links:
     - {label: 'arXiv', url: 'https://arxiv.org/abs/2609.18023'}
-    - {label: 'PDF', url: '/assets/papers/square-root-tree-arxiv-v4.pdf'}
+    - {label: 'PDF', url: 'https://arxiv.org/pdf/2609.18023'}
 
 - title: 'Co-PEER: Auditing Mathematics with Proofs of Error'
   authors: 'Anna Gilbert, Stephen Xia, Kirill Acharya, Shayan Hundrieser, Benjamin Li, Jan Ondras, Vaishali Surianarayanan, Jason Wang, Joon-Hyeok Yim, Arman Cohan, and Quanquan C. Liu'
